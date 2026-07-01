@@ -1,0 +1,164 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\macak\\projects\\VideoGameCQRS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{779A72DB-A588-46CE-BE2D-A1F56F0D8F41}|VideoGameCQRS\\VideoGameCQRS.csproj|c:\\users\\macak\\projects\\videogamecqrs\\videogamecqrs\\controllers\\playerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{779A72DB-A588-46CE-BE2D-A1F56F0D8F41}|VideoGameCQRS\\VideoGameCQRS.csproj|solutionrelative:videogamecqrs\\controllers\\playerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{779A72DB-A588-46CE-BE2D-A1F56F0D8F41}|VideoGameCQRS\\VideoGameCQRS.csproj|c:\\users\\macak\\projects\\videogamecqrs\\videogamecqrs\\features\\players\\createplayer\\createplayercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{779A72DB-A588-46CE-BE2D-A1F56F0D8F41}|VideoGameCQRS\\VideoGameCQRS.csproj|solutionrelative:videogamecqrs\\features\\players\\createplayer\\createplayercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{779A72DB-A588-46CE-BE2D-A1F56F0D8F41}|VideoGameCQRS\\VideoGameCQRS.csproj|c:\\users\\macak\\projects\\videogamecqrs\\videogamecqrs\\features\\players\\getplayerbyid\\getplayerbyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{779A72DB-A588-46CE-BE2D-A1F56F0D8F41}|VideoGameCQRS\\VideoGameCQRS.csproj|solutionrelative:videogamecqrs\\features\\players\\getplayerbyid\\getplayerbyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{779A72DB-A588-46CE-BE2D-A1F56F0D8F41}|VideoGameCQRS\\VideoGameCQRS.csproj|c:\\users\\macak\\projects\\videogamecqrs\\videogamecqrs\\features\\players\\getplayerbyid\\getplayerbyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{779A72DB-A588-46CE-BE2D-A1F56F0D8F41}|VideoGameCQRS\\VideoGameCQRS.csproj|solutionrelative:videogamecqrs\\features\\players\\getplayerbyid\\getplayerbyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{779A72DB-A588-46CE-BE2D-A1F56F0D8F41}|VideoGameCQRS\\VideoGameCQRS.csproj|c:\\users\\macak\\projects\\videogamecqrs\\videogamecqrs\\features\\players\\createplayer\\createplayercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{779A72DB-A588-46CE-BE2D-A1F56F0D8F41}|VideoGameCQRS\\VideoGameCQRS.csproj|solutionrelative:videogamecqrs\\features\\players\\createplayer\\createplayercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{779A72DB-A588-46CE-BE2D-A1F56F0D8F41}|VideoGameCQRS\\VideoGameCQRS.csproj|c:\\users\\macak\\projects\\videogamecqrs\\videogamecqrs\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{779A72DB-A588-46CE-BE2D-A1F56F0D8F41}|VideoGameCQRS\\VideoGameCQRS.csproj|solutionrelative:videogamecqrs\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{779A72DB-A588-46CE-BE2D-A1F56F0D8F41}|VideoGameCQRS\\VideoGameCQRS.csproj|c:\\users\\macak\\projects\\videogamecqrs\\videogamecqrs\\models\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{779A72DB-A588-46CE-BE2D-A1F56F0D8F41}|VideoGameCQRS\\VideoGameCQRS.csproj|solutionrelative:videogamecqrs\\models\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{779A72DB-A588-46CE-BE2D-A1F56F0D8F41}|VideoGameCQRS\\VideoGameCQRS.csproj|c:\\users\\macak\\projects\\videogamecqrs\\videogamecqrs\\data\\videogameappdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{779A72DB-A588-46CE-BE2D-A1F56F0D8F41}|VideoGameCQRS\\VideoGameCQRS.csproj|solutionrelative:videogamecqrs\\data\\videogameappdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GetPlayerByIdQueryHandler.cs",
+              "DocumentMoniker": "C:\\Users\\macak\\projects\\VideoGameCQRS\\VideoGameCQRS\\Features\\Players\\GetPlayerById\\GetPlayerByIdQueryHandler.cs",
+              "RelativeDocumentMoniker": "VideoGameCQRS\\Features\\Players\\GetPlayerById\\GetPlayerByIdQueryHandler.cs",
+              "ToolTip": "C:\\Users\\macak\\projects\\VideoGameCQRS\\VideoGameCQRS\\Features\\Players\\GetPlayerById\\GetPlayerByIdQueryHandler.cs",
+              "RelativeToolTip": "VideoGameCQRS\\Features\\Players\\GetPlayerById\\GetPlayerByIdQueryHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-01T13:21:29.201Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GetPlayerByIdQuery.cs",
+              "DocumentMoniker": "C:\\Users\\macak\\projects\\VideoGameCQRS\\VideoGameCQRS\\Features\\Players\\GetPlayerById\\GetPlayerByIdQuery.cs",
+              "RelativeDocumentMoniker": "VideoGameCQRS\\Features\\Players\\GetPlayerById\\GetPlayerByIdQuery.cs",
+              "ToolTip": "C:\\Users\\macak\\projects\\VideoGameCQRS\\VideoGameCQRS\\Features\\Players\\GetPlayerById\\GetPlayerByIdQuery.cs",
+              "RelativeToolTip": "VideoGameCQRS\\Features\\Players\\GetPlayerById\\GetPlayerByIdQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-01T13:20:57.188Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CreatePlayerCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\macak\\projects\\VideoGameCQRS\\VideoGameCQRS\\Features\\Players\\CreatePlayer\\CreatePlayerCommandHandler.cs",
+              "RelativeDocumentMoniker": "VideoGameCQRS\\Features\\Players\\CreatePlayer\\CreatePlayerCommandHandler.cs",
+              "ToolTip": "C:\\Users\\macak\\projects\\VideoGameCQRS\\VideoGameCQRS\\Features\\Players\\CreatePlayer\\CreatePlayerCommandHandler.cs",
+              "RelativeToolTip": "VideoGameCQRS\\Features\\Players\\CreatePlayer\\CreatePlayerCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-01T11:10:55.655Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CreatePlayerCommand.cs",
+              "DocumentMoniker": "C:\\Users\\macak\\projects\\VideoGameCQRS\\VideoGameCQRS\\Features\\Players\\CreatePlayer\\CreatePlayerCommand.cs",
+              "RelativeDocumentMoniker": "VideoGameCQRS\\Features\\Players\\CreatePlayer\\CreatePlayerCommand.cs",
+              "ToolTip": "C:\\Users\\macak\\projects\\VideoGameCQRS\\VideoGameCQRS\\Features\\Players\\CreatePlayer\\CreatePlayerCommand.cs",
+              "RelativeToolTip": "VideoGameCQRS\\Features\\Players\\CreatePlayer\\CreatePlayerCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-01T10:40:02.835Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\macak\\projects\\VideoGameCQRS\\VideoGameCQRS\\Program.cs",
+              "RelativeDocumentMoniker": "VideoGameCQRS\\Program.cs",
+              "ToolTip": "C:\\Users\\macak\\projects\\VideoGameCQRS\\VideoGameCQRS\\Program.cs",
+              "RelativeToolTip": "VideoGameCQRS\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-01T10:25:35.569Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Player.cs",
+              "DocumentMoniker": "C:\\Users\\macak\\projects\\VideoGameCQRS\\VideoGameCQRS\\Models\\Player.cs",
+              "RelativeDocumentMoniker": "VideoGameCQRS\\Models\\Player.cs",
+              "ToolTip": "C:\\Users\\macak\\projects\\VideoGameCQRS\\VideoGameCQRS\\Models\\Player.cs",
+              "RelativeToolTip": "VideoGameCQRS\\Models\\Player.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-01T09:14:32.929Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "VideoGameAppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\macak\\projects\\VideoGameCQRS\\VideoGameCQRS\\Data\\VideoGameAppDbContext.cs",
+              "RelativeDocumentMoniker": "VideoGameCQRS\\Data\\VideoGameAppDbContext.cs",
+              "ToolTip": "C:\\Users\\macak\\projects\\VideoGameCQRS\\VideoGameCQRS\\Data\\VideoGameAppDbContext.cs",
+              "RelativeToolTip": "VideoGameCQRS\\Data\\VideoGameAppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-01T09:04:57.465Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PlayersController.cs",
+              "DocumentMoniker": "C:\\Users\\macak\\projects\\VideoGameCQRS\\VideoGameCQRS\\Controllers\\PlayersController.cs",
+              "RelativeDocumentMoniker": "VideoGameCQRS\\Controllers\\PlayersController.cs",
+              "ToolTip": "C:\\Users\\macak\\projects\\VideoGameCQRS\\VideoGameCQRS\\Controllers\\PlayersController.cs",
+              "RelativeToolTip": "VideoGameCQRS\\Controllers\\PlayersController.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwA4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-01T09:00:17.881Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
